@@ -1,0 +1,17 @@
+# Iwa Games
+
+> Iwa Games est le studio de jeux vidéo d'une seule personne : Iwann Le Postec, un étudiant français. Son premier jeu sorti, Project XI, est un jeu de foot gratuit sur iPhone et Android.
+
+## Les jeux
+
+- [Project XI](https://projectxi.fr/): jeu de foot, sorti sur l'App Store le 5 novembre 2026 et sur Google Play le 10 novembre 2026. Gratuit, avec des pubs et des achats facultatifs. En 7 langues : français, anglais, espagnol, italien, allemand, portugais, arabe. Trois modes principaux : la draft (600 millions pour choisir onze joueurs, contre ses amis ou contre l'ordinateur), la Carrière (coach d'un club, seul ou en ligne jusqu'à 8 coachs) et Ma Légende (la vie d'un joueur, de 14 ou 16 ans à la retraite).
+- Un jeu de basket: en développement, bientôt sur téléphone. Pas encore de date.
+- Minuit Pile: un cache-cache la nuit, avec une minute pour trouver tout le monde. En développement. Pas encore de date.
+- Chase Me: son tout premier jeu, un policier-voleur dans la vraie vie avec la position des joueurs sur une carte. Un peu abandonné, jamais sorti : il en reste des prototypes.
+
+## Liens
+
+- [Télécharger Project XI sur iPhone](https://apps.apple.com/app/project-xi/id6819640950)
+- [Télécharger Project XI sur Android](https://play.google.com/store/apps/details?id=fr.projectxi.app)
+- [Site du studio](https://iwagames.com/)
+- [Mentions légales](https://iwagames.com/mentions-legales)
