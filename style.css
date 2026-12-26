@@ -9,8 +9,8 @@ p{margin:0 0 .8em;max-width:34em;text-wrap:pretty}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
 button,.bouton{font:700 1.0625rem/1.2 Atkinson,system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7em 1.25em;border:0;border-radius:5px;background:var(--lampe);color:#1b1238;text-decoration:none;cursor:pointer;transition:background .2s,box-shadow .2s}
 button:hover,.bouton:hover{background:#fff;box-shadow:0 0 34px rgba(255,214,140,.55)}
-button.leger,.son,#passer{background:rgba(11,9,32,.45);color:var(--texte);box-shadow:inset 0 0 0 1px rgba(246,241,255,.42)}
-button.leger:hover,.son:hover,#passer:hover{background:rgba(246,241,255,.16);box-shadow:inset 0 0 0 1px #fff}
+button.leger,#passer{background:rgba(11,9,32,.45);color:var(--texte);box-shadow:inset 0 0 0 1px rgba(246,241,255,.42)}
+button.leger:hover,#passer:hover{background:rgba(246,241,255,.16);box-shadow:inset 0 0 0 1px #fff}
 :focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:5px}
 .gestes{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:center;margin:1.2em 0 0;max-width:none}
 .note{color:#cdc4e8;font-size:1rem}
@@ -21,7 +21,7 @@ nav{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem}
 main{max-width:46rem;margin:0 auto;padding:0 20px 80px}
 section{padding:56px 0;border-top:1px solid rgba(246,241,255,.18)}
 .voix{color:#cdc4e8;margin-bottom:1.6em}
-html:not(.film) :is(#passer,#chargement,#soustitre,.son,button[data-suite],button[data-aller]){display:none}
+html:not(.film) :is(#passer,#chargement,#soustitre,#oreille,button[data-suite],button[data-aller]){display:none}
 html.attente:not(.film) :is(main,header){visibility:hidden}
 html.attente:not(.film) #chargement{display:block;position:fixed;inset:auto 0 12vh;margin:auto;text-align:center;color:#cdc4e8}
 /* Le film */
@@ -32,7 +32,6 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 .film nav a{text-decoration:none;padding:.6em 0;font-size:1rem;opacity:.86}
 .film nav a:hover{text-decoration:underline;opacity:1}
 .film nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;opacity:1}
-.film .son{min-height:44px;font-size:1rem;padding:.4em 1em;font-weight:600}
 .film main{padding:0;max-width:none}
 .film .voix{display:none}
 .film section{position:fixed;z-index:3;left:0;bottom:0;border:0;width:min(47vw,620px);padding:0 0 clamp(34px,7vh,76px) clamp(18px,4.4vw,76px);visibility:hidden;opacity:0;transition:opacity .45s,visibility 0s .45s;text-shadow:0 1px 18px rgba(5,3,20,.85)}
@@ -42,9 +41,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 .film #depart::before{background:linear-gradient(0deg,rgba(7,5,24,.86),rgba(7,5,24,.35) 38%,rgba(7,5,24,0) 60%)}
 .film section button,.film section a{text-shadow:none}
 .film .suite{margin-top:1.5em}
-.film .gestes+.note{margin-top:1em}
-.film .gestes~.suite{background:rgba(11,9,32,.45);color:var(--texte);box-shadow:inset 0 0 0 1px rgba(246,241,255,.42)}
-.film .gestes~.suite:hover{background:rgba(246,241,255,.16)}
+.gestes+.note{margin-top:1em}
 #soustitre{position:fixed;z-index:3;inset:auto 0 0;margin:0 auto;max-width:29em;padding:0 22px calc(9.5vh + 26px);text-align:center;font-size:clamp(1.25rem,2.1vw,1.72rem);line-height:1.32;font-weight:600;text-wrap:balance;text-shadow:0 0 3px rgba(5,3,20,.9),0 2px 16px rgba(5,3,20,.95);opacity:0;transition:opacity .3s;pointer-events:none}
 #soustitre.dit{opacity:1}
 .film body::before,.film body::after{content:"";position:fixed;z-index:2;left:0;right:0;height:9.5vh;background:#04030c;transition:transform 1.1s cubic-bezier(.6,0,.2,1);pointer-events:none}
@@ -53,6 +50,12 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 #passer{position:fixed;z-index:4;right:clamp(18px,3vw,40px);bottom:calc(9.5vh + 20px);min-height:44px;font-weight:600;font-size:1rem;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
 .film.vol #passer{opacity:.85;visibility:visible;transition:opacity .5s 1.2s}
 .film.vol nav{visibility:hidden}
+/* Les navigateurs attendent un geste avant de laisser sortir le son : on le dit, sans bouton, et ça s'efface tout seul. */
+#oreille{position:fixed;z-index:4;inset:calc(9.5vh + 22px) 0 auto;margin:auto;max-width:none;text-align:center;font-size:1.0625rem;font-weight:600;text-shadow:0 0 3px rgba(5,3,20,.9),0 1px 14px rgba(5,3,20,.95);pointer-events:none;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+.film:not(.entend,.muet) #oreille{opacity:1;visibility:visible;transition:opacity .8s .6s;animation:respire 2.4s ease-in-out 1.6s infinite}
+@keyframes respire{50%{opacity:.45}}
+.doigt{display:none}@media(pointer:coarse){.doigt{display:inline}.souris{display:none}}
+.mobile .liens{display:none}
 @media(max-width:760px),(max-aspect-ratio:1/1){
  body{font-size:1.0625rem}
  .film nav{display:none}
@@ -67,7 +70,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 }
 @media(min-width:761px) and (max-height:640px){.film section{width:min(56vw,620px);padding-bottom:22px}h2{font-size:1.9rem;margin-bottom:.35em}.film p{line-height:1.42;margin-bottom:.6em}.film .bouton,.film button{padding-block:9px}}
 @media(max-height:520px){.film section{padding-bottom:18px}h1,h2{font-size:1.5rem}.film p{margin-bottom:.4em;line-height:1.35}.film .note{display:none}}
-@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
 
 /* Bas de page et pages simples */
 footer{max-width:46rem;margin:0 auto;padding:22px 20px 40px;font-size:.95rem;color:#cdc4e8;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
