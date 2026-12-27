@@ -1,6 +1,6 @@
 # Iwa Games
 
-> Iwa Games est le nom sous lequel Iwann Le Postec, un étudiant français de 20 ans, sort ses jeux vidéo. Son premier jeu sorti, Project XI, est un jeu de foot gratuit sur iPhone, sur Android et sur ordinateur, dans le navigateur.
+> Iwa Games est le nom sous lequel Iwann, un étudiant français de 20 ans, sort ses jeux vidéo. Son premier jeu sorti, Project XI, est un jeu de foot gratuit sur iPhone, sur Android et sur ordinateur, dans le navigateur.
 
 ## Les jeux
 
@@ -11,11 +11,10 @@
 
 ## Le site
 
-- [Mon histoire](https://iwagames.com/mon-histoire): Je m’appelle Iwann Le Postec, j’ai 20 ans, je suis étudiant et je viens de Bretagne. Voilà comment j’ai commencé à faire des jeux vidéo.
+- [Mon histoire](https://iwagames.com/mon-histoire): Je m’appelle Iwann, j’ai 20 ans, je suis étudiant et je viens de Bretagne. Voilà comment j’ai commencé à faire des jeux vidéo.
 - [Journal de bord](https://iwagames.com/journal): Ce que j’ai fait sur mes jeux et quand : les sorties de Project XI, le jeu de basket, et tout depuis la première sauvegarde du 7 août 2026.
 - [Mes jeux](https://iwagames.com/jeux): Les jeux d’Iwa Games : Project XI, gratuit et déjà sorti, un jeu de basket et Minuit Pile en développement, et Chase Me, mon tout premier jeu.
 - [Contact](https://iwagames.com/contact): Un bug, une idée, une question sur un de mes jeux ? Voilà mon adresse e-mail, le Discord de Project XI et mes réseaux.
-- [Mentions légales](https://iwagames.com/mentions-legales)
 
 ## Jouer à Project XI
 
