@@ -9,6 +9,10 @@
 - [Minuit Pile](https://iwagames.com/minuit-pile): Minuit Pile est un cache-cache, la nuit. Tu as douze secondes pour te cacher, et le chasseur a une minute pour trouver tout le monde. Il est encore en développement. Genre : Cache-cache. État : En développement. Sortie : Pas encore de date. Joueurs : Jusqu’à six en ligne, ou contre des robots. Personnages : 13, avec deux pouvoirs chacun. Mondes : 19. Plateformes : Pas encore annoncées.
 - [Chase Me](https://iwagames.com/chase-me): Chase Me est le premier jeu que j’ai fait. C’est un policier-voleur dans la vraie vie, avec tes potes et ton téléphone. Il n’est jamais sorti. Genre : Policier-voleur dans la vraie vie. État : En pause, jamais sorti. Ce qu’il en reste : Des prototypes. Joueurs : Entre amis, dehors.
 
+## Project XI 2.0
+
+- [Project XI 2.0](https://iwagames.com/project-xi-2): Avant, un match de Project XI, c’était des pions vus de loin. À partir de 2027, tu suis l’action en 3D, tout près des joueurs. C’est quand, la 2.0 ? À partir de 2027. Tu joues sur ton téléphone ou dans le navigateur, comme avant. Est-ce que ça reste gratuit ? Oui. Il y a des pubs et des achats facultatifs, comme avant. Est-ce que je peux garder l’ancienne vue ? Oui, dans les Réglages. Pour Ma Légende, tu peux garder le match dessiné. Pour la Carrière, tu choisis « En 3D » ou « Vu du dessus », et « Classique » reste là quand tu joues en solo.
+
 ## Le site
 
 - [Mon histoire](https://iwagames.com/mon-histoire): Je m’appelle Iwann, j’ai 20 ans, je suis étudiant et je viens de Bretagne. Voilà comment j’ai commencé à faire des jeux vidéo.

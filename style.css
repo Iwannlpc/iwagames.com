@@ -132,6 +132,9 @@ header nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .minuit .fond{object-position:62% 40%}
 .minuit>:is(.dire,.mondes){position:relative;z-index:1}.minuit .dire{max-width:33rem;text-shadow:0 1px 16px rgba(10,5,2,.8)}
 .mondes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:46rem}.mondes img{width:100%;height:auto}
+.deuxzero{--accent:#b9f24a;min-height:min(820px,94vh);display:flex;align-items:flex-end;background:#0a2e1e}
+.deuxzero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,21,12,.9),rgba(4,21,12,.1) 62%)}
+.deuxzero .dire{position:relative;z-index:1;max-width:34rem;text-shadow:0 1px 16px rgba(4,21,12,.8)}#accueil .deuxzero h2{font-size:clamp(2.4rem,6vw,5rem);font-stretch:120%}.deuxzero .aller{color:#0b2a1a}@media(min-width:760px){#accueil .deuxzero h2{white-space:nowrap}}
 .chase{--accent:#ff6d9c;min-height:min(620px,74vh);display:flex;align-items:flex-end;background:#0b0920}
 .chase::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,9,32,.88),rgba(11,9,32,.1) 70%)}
 .chase .dire{position:relative;z-index:1;max-width:32rem}
@@ -175,3 +178,6 @@ footer{max-width:46rem;margin:0 auto;padding:22px 20px 40px;font-size:.95rem;col
 .page main{padding-top:24px}.page h1{font-size:clamp(1.9rem,4.4vw,2.7rem)}.page h2{font-size:1.4rem;margin:1.8em 0 .5em}.page section{border:0;padding:0}
 .page li{margin-bottom:.4em}
 @media(max-width:350px){.film header nav,.direct header nav{gap:0 .6rem}.film header nav a,.direct header nav a{font-size:.875rem}}
+
+/* Le « 2.0 » du film */
+#deux{position:fixed;left:50%;top:48%;margin:0;visibility:hidden;pointer-events:none;z-index:2;font:900 min(46vw,62vh)/.8 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.045em;color:#fff;white-space:nowrap;will-change:transform,opacity;transform:translate(-50%,-50%)}
