@@ -28,7 +28,7 @@
 
 ## Dernières nouvelles
 
-- 27 décembre 2026 : Le site est en ligne. Je voulais que ça soit un film, et qu’on se sente comme un oiseau qui vole d’un jeu à l’autre. La voix, c’est la mienne, refaite avec ElevenLabs.
+- 27 décembre 2026 : Le site est en ligne. Je voulais que ça soit un film, et qu’on se sente comme un oiseau qui vole d’un jeu à l’autre.
 - 26 décembre 2026 : Première version du jeu de basket. On peut créer son joueur, s’entraîner dans la vieille salle et jouer ses premiers matchs en 3D. Le nom que je lui donne est provisoire, je cherche encore le vrai. J’en dis plus sur sa page.
 - 25 décembre 2026 : Une carrière entière en cinq minutes. Dans Ma Légende, il y a maintenant la carrière éclair. De 16 à 34 ans, tu choisis tes clubs et tu joues quatre actions au doigt. À la fin, tu envoies un lien à un pote et il essaie de battre ton score avec les mêmes clubs.
 - 10 décembre 2026 : La Carrière se joue avec tes potes. Chacun prend un club du même championnat, jusqu’à huit coachs. Contre un pote, le match est en direct, et au mercato vous vous faites des offres entre vous. C’est une bêta.Le même jour, des commentateurs sont arrivés dans les matchs. Un des deux a ma voix.
