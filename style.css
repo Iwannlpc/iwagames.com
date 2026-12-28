@@ -40,6 +40,8 @@ header nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .film #depart::before{background:linear-gradient(0deg,rgba(7,5,24,.86),rgba(7,5,24,.35) 38%,rgba(7,5,24,0) 60%)}
 .film .arret button,.film .arret a{text-shadow:none}
 .film .suite{margin-top:1.5em}
+.film .gestes .suite{margin-top:0;background:rgba(9,7,28,.45);color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.film .gestes .suite:hover{background:#fff;color:#1b1238}
+.vise,.vise canvas{cursor:pointer}
 .gestes+.note{margin-top:1em}
 .film:not(.final) :is(#accueil,footer){display:none}
 #soustitre{position:fixed;z-index:3;inset:auto 0 0;margin:0 auto;max-width:29em;padding:0 22px calc(9.5vh + 26px);text-align:center;font-size:clamp(1.25rem,2.1vw,1.72rem);line-height:1.32;font-weight:600;text-wrap:balance;text-shadow:0 0 3px rgba(5,3,20,.9),0 2px 16px rgba(5,3,20,.95);opacity:0;transition:opacity .3s;pointer-events:none}
@@ -111,6 +113,7 @@ header nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .fenetres b{display:block;font:800 clamp(1.15rem,1.7vw,1.6rem)/1.15 Archivo,sans-serif;font-stretch:112%;margin-bottom:.18em;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:.2em}
 @media(hover:hover){.fenetres:hover a:not(:hover){flex-grow:.86}.fenetres:hover a:not(:hover) img{filter:brightness(.72)}.fenetres a:hover{flex-grow:1.75}}
 .fenetres a:focus-visible{outline-offset:-5px}
+.fenetres span{font-size:1.0625rem;padding-inline:14px}.fenetres a[href="/partenaires"] img{object-position:71% 50%}
 /* Les lieux */
 .lieu-jeu{position:relative;overflow:hidden;padding:clamp(64px,9vw,132px) clamp(20px,6vw,104px)}
 .lieu-jeu figure{margin:0}.lieu-jeu figcaption{font-size:1rem;margin-top:.7em;color:inherit}
@@ -141,6 +144,12 @@ header nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .moi{background:#ffe6b8;color:#1b1238;display:grid;grid-template-columns:minmax(0,33rem) minmax(0,1fr);gap:0 clamp(36px,7vw,120px);align-items:center}
 .moi .ecrans{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,30px);align-items:start}.moi .ecrans figure+figure{margin-top:16%}
 .moi .aller{background:#1b1238;color:#fff}.moi .aller:hover{background:#d52a73}.moi .aller:focus-visible{outline-color:#1b1238}
+/* Le stand de frites : l'auvent descend de la partie d'avant */
+.stand{--accent:#ffcf4a;min-height:min(820px,92vh);display:flex;align-items:flex-end;background:#120a12}
+.stand .fond{object-position:70% 50%}
+.stand::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,7,14,.9),rgba(14,7,14,.58) 36%,rgba(14,7,14,0) 62%)}
+.stand{--p:100px;--r:25px}.stand::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:66px;background:linear-gradient(90deg,#c9281f 50%,#fff 0) 0 0/var(--p) 100% round;-webkit-mask:radial-gradient(25% var(--r) at 25% calc(100% - var(--r)),#000 97%,transparent) 0 0/var(--p) 100% round,radial-gradient(25% var(--r) at 75% calc(100% - var(--r)),#000 97%,transparent) 0 0/var(--p) 100% round,linear-gradient(#000,#000) 0 0/100% calc(100% - var(--r)) no-repeat;mask:radial-gradient(25% var(--r) at 25% calc(100% - var(--r)),#000 97%,transparent) 0 0/var(--p) 100% round,radial-gradient(25% var(--r) at 75% calc(100% - var(--r)),#000 97%,transparent) 0 0/var(--p) 100% round,linear-gradient(#000,#000) 0 0/100% calc(100% - var(--r)) no-repeat}
+.stand .dire{position:relative;z-index:1;max-width:32rem;text-shadow:0 1px 16px rgba(14,7,14,.85)}
 .questions-accueil{background:var(--nuit);padding:clamp(64px,8vw,116px) clamp(20px,6vw,104px) clamp(40px,5vw,72px)}
 #accueil .questions-accueil h2{font-size:clamp(1.9rem,4vw,3.1rem)}
 .liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:.4rem clamp(28px,4vw,64px);margin-top:1.4rem}
@@ -167,6 +176,7 @@ header nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
  .panier{display:block;padding:0 20px 0}.panier .large{margin-inline:-20px;height:62vw}.panier .dire{padding:44px 0 30px}.panier .tel{width:74vw;margin:0 auto;height:112vw;overflow:hidden}
  .minuit{padding-top:58vw;min-height:0;gap:34px}.minuit .fond{height:74vw;inset:0 0 auto}.minuit::after{background:linear-gradient(0deg,#150c07 0,rgba(21,12,7,0) 34vw);inset:auto 0 auto;top:0;height:74.5vw}
  .chase{min-height:112vw}
+ .stand{min-height:0;padding-top:calc(48px + 92vw)}.stand .fond{height:calc(48px + 100vw);inset:0 0 auto;object-position:69% 50%}.stand{--p:65px;--r:16px}.stand::before{height:50px}.stand::after{background:linear-gradient(0deg,#120a12 0,rgba(18,10,18,0) 40vw);inset:0 0 auto;height:calc(49px + 100vw)}
  .moi{display:flex;flex-direction:column-reverse;align-items:stretch;gap:44px}
  .aller{width:100%;justify-content:center}
 }
@@ -177,4 +187,6 @@ footer{max-width:46rem;margin:0 auto;padding:22px 20px 40px;font-size:.95rem;col
 .page{overflow:auto}
 .page main{padding-top:24px}.page h1{font-size:clamp(1.9rem,4.4vw,2.7rem)}.page h2{font-size:1.4rem;margin:1.8em 0 .5em}.page section{border:0;padding:0}
 .page li{margin-bottom:.4em}
-@media(max-width:350px){.film header nav,.direct header nav{gap:0 .6rem}.film header nav a,.direct header nav a{font-size:.875rem}}
+@media(max-width:760px){header nav a[href="/journal"]{display:none}}
+@media(max-width:400px){.film header nav,.direct header nav{gap:0 .7rem}.film header nav a,.direct header nav a{font-size:.9375rem}}
+@media(max-width:350px){.film header nav,.direct header nav{gap:0 .55rem}.film header nav a,.direct header nav a{font-size:.8125rem}}
